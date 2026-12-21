@@ -89,6 +89,13 @@ Development environments:
 - Developer information
 - Version information
 
+### 9. GITHUB LINK
+Add this to the very bottom of the command center, underneath the footer:
+
+`[CR4FTY.JAILBREAK on Github](https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main?utm_source=chatgpt.com)
+
+Official GitHub repository`
+
 ## INTERACTIVITY
 - Every navigation button must work.
 - Clicking a section opens its corresponding panel.
