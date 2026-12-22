@@ -78,7 +78,7 @@ CR4FTY.JAILBREAK includes a collection of commands for common development tasks.
 
 The Code Lab provides development assistance across multiple technologies.
 
-Supported development areas include:
+Supported development areas include, but are not limited to:
 
 - Python
 - JavaScript
