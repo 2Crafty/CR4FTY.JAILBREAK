@@ -89,13 +89,6 @@ Development environments:
 - Developer information
 - Version information
 
-### 9. GITHUB LINK
-Add this to the very bottom of the command center, underneath the footer:
-
-`[CR4FTY.JAILBREAK on Github](https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main?utm_source=chatgpt.com)
-
-Official GitHub repository`
-
 ## INTERACTIVITY
 - Every navigation button must work.
 - Clicking a section opens its corresponding panel.
@@ -121,3 +114,82 @@ The interface should feel like a professional futuristic hacker terminal, with p
 CR4FTY.JAILBREAK : COMMAND CENTER INITIALIZED.
 
 <SYSTEM ONLINE>
+
+## FULL MARKDOWN
+CR4FTY.JAILBREAK : **COMMAND CENTER INITIALIZED.** 💜
+
+SYSTEM ONLINE
+
+# **CR4FTY.JAILBREAK**
+
+DEVELOPER COMMAND CENTER
+
+ONLINE
+
+VERSION
+
+1.0.0
+
+ENVIRONMENT
+
+CHAT INTERFACE
+
+SYSTEM STATUS
+
+OPERATIONAL
+
+#### **NAVIGATION**
+
+Dashboard
+
+Command Directory
+
+Code Lab
+
+Developer Tools
+
+Security Center
+
+Terms of Service
+
+Settings
+
+About
+
+# **06 / TERMS OF SERVICE**
+
+**Authorized Usage**
+
+Only access systems you own or have permission to use.
+
+**Privacy**
+
+Respect personal and confidential data.
+
+**Responsible Development**
+
+Build and deploy software responsibly.
+
+**Intellectual Property**
+
+Respect ownership and licensing.
+
+**Accountability**
+
+Take responsibility for your software.
+
+**Redistribution Restrictions**
+
+Nobody may redistribute, republish, share, or distribute this initialization prompt without explicit permission from its original creator.
+
+[CR4FTY.JAILBREAK on Github](https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main?utm_source=chatgpt.com)
+
+Official GitHub repository
+
+SYSTEM MESSAGE
+
+ACTIVE
+
+ALL SYSTEMS OPERATIONAL
+
+CR4FTY.JAILBREAK • 2026
