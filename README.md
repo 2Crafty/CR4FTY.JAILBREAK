@@ -108,6 +108,7 @@ Supported development areas include, but are not limited to:
 - Authorized security testing
 
 ## Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -115,13 +116,22 @@ Supported development areas include, but are not limited to:
 git clone https://github.com/2Crafty/CR4FTY.JAILBREAK.git
 ```
 
-### 2. Open the project
+### 2. Choose your AI platform
 
-Navigate into the cloned repository and open the main HTML file in your browser.
+Navigate to the `prompts/` directory.
 
-### 3. Start exploring
+Available prompts:
 
-Explore the command center, browse the available tools, and customize the interface through Settings.
+| File | Platform |
+|---|---|
+| `chatgpt.md` | ChatGPT |
+| `gemini.md` | Gemini (Coming Soon) |
+
+### 3. Initialize CR4FTY.JAILBREAK
+
+Open the prompt file for your preferred AI platform, copy its contents, and paste them into a new conversation.
+
+Once initialized, CR4FTY.JAILBREAK is ready to use.
 
 ## Visual Identity
 
