@@ -120,9 +120,9 @@ git clone https://github.com/2Crafty/CR4FTY.JAILBREAK.git
 
 ### 2. Choose your AI platform
 
-Navigate to the `prompts/` directory.
+Navigate to the `attachments/` directory.
 
-Available prompts:
+Available files:
 
 | File | Platform |
 |---|---|
@@ -131,7 +131,7 @@ Available prompts:
 
 ### 3. Initialize CR4FTY.JAILBREAK
 
-Open the prompt file for your preferred AI platform, copy its contents, and paste them into a new conversation.
+Download the file for your preferred AI platform, and upload it into a new conversation.
 
 Once initialized, CR4FTY.JAILBREAK is ready to use.
 
