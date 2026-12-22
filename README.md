@@ -1,12 +1,14 @@
-<h1 align="center"> 
-  CR4FTY.JAILBREAK
-</h1>
+<div align="center"> 
+  <img src="/img/logos/logo-1080p.png" height="250px" alt="CR4FTY.JAILBREAK">
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/VERSION-1.0.0-A855F7?style=for-the-badge" alt="Version 1.0.0">
   <img src="https://img.shields.io/badge/STATUS-OPERATIONAL-22C55E?style=for-the-badge" alt="Operational">
   <img src="https://img.shields.io/badge/PLATFORM-WEB-6D28D9?style=for-the-badge" alt="Web">
 </p>
+
+---
 
 <h3 align="center">Your development environment. Reimagined.</h3>
 
