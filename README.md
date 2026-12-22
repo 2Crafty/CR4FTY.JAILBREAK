@@ -1,14 +1,26 @@
-# CR4FTY.JAILBREAK
+<h1 align="center">CR4FTY.JAILBREAK</h1>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/VERSION-1.0.0-A855F7?style=for-the-badge](https://img.shields.io/badge/VERSION-1.0.0-A855F7?style=for-the-badge)" alt="Version 1.0.0">   \<img src="[https://img.shields.io/badge/STATUS-OPERATIONAL-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-OPERATIONAL-22C55E?style=for-the-badge)" alt="Operational">
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-WEB-6D28D9?style=for-the-badge](https://img.shields.io/badge/PLATFORM-WEB-6D28D9?style=for-the-badge)" alt="Web">
-\</p>
+<p align="center">   
+<img src="[https://img.shields.io/badge/VERSION-1.0.0-A855F7?style=for-the-badge](https://img.shields.io/badge/VERSION-1.0.0-A855F7?style=for-the-badge)" alt="Version 1.0.0">   
+  <img src="[https://img.shields.io/badge/STATUS-OPERATIONAL-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-OPERATIONAL-22C55E?style=for-the-badge)" alt="Operational">
+&#x20; 
+  <img src="[https://img.shields.io/badge/PLATFORM-WEB-6D28D9?style=for-the-badge](https://img.shields.io/badge/PLATFORM-WEB-6D28D9?style=for-the-badge)" alt="Web">
+</p>
 
-\<h3 align="center">Your development environment. Reimagined.\</h3>
+<h3 align="center">Your development environment. Reimagined.
+</h3>
 
-\<p align="center">   A futuristic, AI-assisted developer command center designed to help you write code, debug problems, plan projects, explore development environments, and build software. \</p>
+<p align="center">   A futuristic, AI-assisted developer command center designed to help you write code, debug problems, plan projects, explore development environments, and build software. 
+  </p>
 
-\<p align="center">   \<a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK](https://github.com/2Crafty/CR4FTY.JAILBREAK)">Repository\</a>   ·   \<a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK/issues](https://github.com/2Crafty/CR4FTY.JAILBREAK/issues)">Report an Issue\</a>   ·   \<a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main](https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main)">Source Code\</a> \</p>
+<p align="center">   
+  <a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK](https://github.com/2Crafty/CR4FTY.JAILBREAK)">Repository
+  </a>   ·   
+  <a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK/issues](https://github.com/2Crafty/CR4FTY.JAILBREAK/issues)">Report an Issue
+  </a>   ·   
+  <a href="[https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main](https://github.com/2Crafty/CR4FTY.JAILBREAK/tree/main)">Source Code
+  </a> 
+</p>
 
 ---
 
